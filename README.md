@@ -20,4 +20,5 @@ To Simulate Triangular-wave-generator using Op-amp
 
 
 **RESULT:**
+
 Thus a  Simulation of  Triangular-wave-generator using  ICL8038-Function-generator-ICwas done.
