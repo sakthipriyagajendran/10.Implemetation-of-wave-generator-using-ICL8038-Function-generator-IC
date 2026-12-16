@@ -8,14 +8,22 @@ To Simulate Triangular-wave-generator using Op-amp
 **PROCEDURE:**
 
 1.Connect the IC 8038 circuit as per the circuit diagram.
-2. Connect the required resistors and capacitors.
-3. Apply the specified DC power supply.
-4. Connect the CRO to the output terminals.
-5. Observe the sine, square and triangular waveforms.
-6. Adjust the frequency control to obtain the desired frequency.
-7. Measure the amplitude and frequency of each waveform.
-8. Compare the observed waveforms with theoretical values.
-9. Record the readings and verify the results.
+
+2.Connect the required resistors and capacitors.
+  
+3.Apply the specified DC power supply.
+ 
+4.Connect the CRO to the output terminals.
+
+5.Observe the sine, square and triangular waveforms.
+
+6.Adjust the frequency control to obtain the desired frequency.
+ 
+7.Measure the amplitude and frequency of each waveform.
+ 
+8.Compare the observed waveforms with theoretical values.
+ 
+9.Record the readings and verify the results.
 
 
   **CIRCUIT DIAGRAM**
